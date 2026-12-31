@@ -129,9 +129,12 @@ export const projects = [
     status: 'Prototype',
     summary:
       'A project for reporting unsafe water conditions, designed around accessible, mobile-first reporting.',
-    role: todo('Role to be added'),
+    role: 'Personal project',
     tech: ['Figma'],
-    link: todo('Prototype link to be added'),
+    link: {
+      label: 'Open the prototype',
+      href: 'https://www.figma.com/make/qnAL7YsZ4gCokakXGuwdCK/Refine-WaterVoice-Community-App?t=trAGV46xwj9LbOre-20&fullscreen=1',
+    },
   },
 ];
 
